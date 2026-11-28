@@ -97,3 +97,11 @@
   bundled by the parent (this competition takes no `makefun record`).
   The parent must also attach this subagent's usage rows at bundle time
   (a Muse subagent cannot attach its own rows).
+
+## Submission
+
+- Submission: 01a22040-2510-715b-8b0f-8e8b3fd1adfa
+- Commit: 3e24db7d76d273b7d56f3abe80664a11172e35f9
+- Repo: https://github.com/lukmannurh/u-riidzhsn-pump-fun-bot-sprint-make-bot-and-win-cb203fed
+- Claim code: AF-FQXH2-P0X7R-C1Z0N-W030R
+- Submitted: 2026-11-28T03:43:42.390Z (parent pipeline)
